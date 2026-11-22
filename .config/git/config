@@ -12,8 +12,8 @@
 [includeIf "gitdir:~/github.com/idos-network/"]
 	path = config-idos
 
-[url "ssh://git@github.com/"]
-	insteadOf = https://github.com/
+[includeIf "gitdir:~/github.com/"]
+	path = config-github
 
 [core]
 	editor = vim
